@@ -1,0 +1,64 @@
+{
+  "request": {
+    "reader": [
+      {
+        "name": "id",
+        "type": "integer",
+        "required": true,
+        "nullable": false
+      },
+      {
+        "name": "amount",
+        "type": "number",
+        "required": true,
+        "nullable": false
+      },
+      {
+        "name": "comment",
+        "type": "string",
+        "required": false,
+        "nullable": true
+      }
+    ],
+    "candidate": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": false,
+        "nullable": true
+      },
+      {
+        "name": "amount",
+        "type": "integer",
+        "required": true,
+        "nullable": false
+      },
+      {
+        "name": "region",
+        "type": "string",
+        "required": true,
+        "nullable": false
+      }
+    ]
+  },
+  "result": {
+    "compatible": false,
+    "issues": [
+      {
+        "name": "id",
+        "reason": "may_be_missing"
+      },
+      {
+        "name": "id",
+        "reason": "may_be_null"
+      },
+      {
+        "name": "id",
+        "reason": "type_mismatch"
+      }
+    ],
+    "extra_columns": [
+      "region"
+    ]
+  }
+}
